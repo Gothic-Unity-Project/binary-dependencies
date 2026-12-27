@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.3] - 2026-12-27
+
+### Fixed
+- ZenKitCAPI (`zenkitcapi.dll`, Android and Linux `libzenkitcapi.so`) from the Gothic-Unity-Project forks:
+    - Gothic 2 packed NPC inventory read and written as one string like Gothic, instead of nine joined with `;` (https://github.com/GothicKit/ZenKit/pull/145)
+    - `next_on_timer` of a VOB is `FLT_MAX` (no timer) by default like in Gothic's saves, instead of 0 (https://github.com/GothicKit/ZenKit/pull/144)
+
 ## [1.8.2] - 2026-12-27
 
 ### Fixed
