@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.2] - 2026-12-27
+
+### Fixed
+- ZenKitCAPI (`zenkitcapi.dll`, Android and Linux `libzenkitcapi.so`) from the Gothic-Unity-Project forks:
+    - Every Gothic 2 symbol value of a save named by its index (`symValue<i>_<j>`), so Gothic 2 no longer hangs loading saves written by ZenKit (https://github.com/GothicKit/ZenKit/pull/143)
+    - Guild attitude table sized per game: 66x66 in Gothic 2, 42x42 in Gothic 1 (https://github.com/GothicKit/ZenKit/pull/141, https://github.com/GothicKit/ZenKitCAPI/pull/6)
+    - Archive header date written without strftime's `%-d`, which isn't supported on Windows (https://github.com/GothicKit/ZenKit/pull/142)
+    - `ZkNpc_setAiVars` copies all elements instead of `len` bytes (https://github.com/GothicKit/ZenKitCAPI/pull/7)
+
 ## [1.8.1] - 2026-12-25
 
 ### Fixed
