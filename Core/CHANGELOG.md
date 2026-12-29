@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.5] - 2026-12-29
+
+### Fixed
+- ZenKitCAPI (`zenkitcapi.dll`, Android and Linux `libzenkitcapi.so`) from the Gothic-Unity-Project fork:
+    - `ZkSkyController_new` and `ZkSkyController_del` exported under their correct names instead of `ZkSkyContoller_*`, so ZenKitCS can create and free a world's sky controller (https://github.com/GothicKit/ZenKitCAPI/pull/8)
+
 ## [1.8.4] - 2026-12-28
 
 ### Fixed
